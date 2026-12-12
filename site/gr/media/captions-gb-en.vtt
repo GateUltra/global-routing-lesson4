@@ -1,0 +1,217 @@
+WEBVTT
+
+00:00:00.100 --> 00:00:06.080
+Suppose we’re building a railway between two towns, and we haven’t laid a single track yet.
+
+00:00:06.080 --> 00:00:10.930
+On this chip, our two towns are those little pins, A and B.
+
+00:00:10.930 --> 00:00:16.070
+A global router has to choose which regions of the chip our wire will pass through.
+
+00:00:16.070 --> 00:00:18.235
+Let’s zoom in on the grid.
+
+00:00:18.235 --> 00:00:23.770
+There’s A, down on the left, and B is two squares to the right and one square up.
+
+00:00:23.770 --> 00:00:26.015
+Where would you put the bend?
+
+00:00:26.015 --> 00:00:30.648
+Imagine folding a strip of paper so that one end lands on each pin.
+
+00:00:31.328 --> 00:00:35.713
+Let’s keep both pins where they are and give ourselves just one bend.
+
+00:00:35.713 --> 00:00:40.498
+Start at A, pick either corner on the board, and finish at B.
+
+00:00:40.498 --> 00:00:43.348
+Go on, give it a try!
+
+00:00:43.348 --> 00:00:48.273
+If you set off horizontally from A, you’ll travel two squares to the right.
+
+00:00:48.273 --> 00:00:51.423
+Turn upwards, and that’s your third step.
+
+00:00:51.423 --> 00:00:56.980
+Go up first, though, and those same two horizontal steps move to the top of the grid.
+
+00:00:57.660 --> 00:01:01.575
+Follow the little marker as it travels along the lower route.
+
+00:01:01.575 --> 00:01:06.600
+Each time it moves from one dot to the next, we’ve crossed one more grid edge.
+
+00:01:06.600 --> 00:01:11.470
+Two horizontal edges, one vertical edge, and that makes three.
+
+00:01:11.470 --> 00:01:16.970
+So why are there four dots here, when one of them was already under our feet before we moved?
+
+00:01:16.970 --> 00:01:22.040
+The length display tells us how far we’ve travelled, in units of one grid edge.
+
+00:01:22.720 --> 00:01:25.960
+Now let’s take a walk round the other side.
+
+00:01:25.960 --> 00:01:30.475
+One step up, two steps across, and there’s that three again!
+
+00:01:30.475 --> 00:01:34.810
+The order in which we leave the source gives these routes their names.
+
+00:01:34.810 --> 00:01:40.615
+Horizontal then vertical is HV, and vertical then horizontal is VH.
+
+00:01:40.615 --> 00:01:44.465
+Let’s lay one sketch over the other and see what happens.
+
+00:01:44.465 --> 00:01:50.340
+Same start, same finish, same length, yet the two routes don’t share a single edge.
+
+00:01:51.380 --> 00:01:55.335
+Could a clever choice of corner get us to B in just two steps?
+
+00:01:55.335 --> 00:01:58.290
+Look at the horizontal distance first.
+
+00:01:58.290 --> 00:02:03.545
+We have to cross two columns to reach B, and we still have to climb one square.
+
+00:02:03.545 --> 00:02:07.335
+Every step on this grid can do just one of those jobs.
+
+00:02:07.335 --> 00:02:10.560
+So three is the lower bound on our length.
+
+00:02:10.560 --> 00:02:12.745
+Both bends get us there!
+
+00:02:12.745 --> 00:02:16.096
+What else could help us decide which one to keep?
+
+00:02:17.136 --> 00:02:21.686
+Here’s Brunel’s little twist, a reservation on the bottom right edge.
+
+00:02:21.686 --> 00:02:25.611
+An earlier net has already taken the only slot on that edge.
+
+00:02:25.611 --> 00:02:30.166
+See those two numbers beside it, demand first, then capacity?
+
+00:02:30.166 --> 00:02:34.211
+One over one means it’s full, but we’re still within budget.
+
+00:02:34.211 --> 00:02:36.961
+All the other edges are empty for now.
+
+00:02:36.961 --> 00:02:43.196
+Keep your eye on that edge as our wire comes in, because the corner alone won’t tell you which slot we’ve used.
+
+00:02:43.876 --> 00:02:47.461
+Take the horizontal-first route along the bottom of the grid.
+
+00:02:47.461 --> 00:02:51.396
+We’re asking for a second slot on an edge that’s already full.
+
+00:02:51.396 --> 00:02:55.371
+Watch the badge change from one over one to two over one.
+
+00:02:55.371 --> 00:03:00.556
+Two requests, minus one available slot, gives us one unit of overflow.
+
+00:03:00.556 --> 00:03:03.921
+Now, exactly where did the red mark appear?
+
+00:03:03.921 --> 00:03:06.486
+Just there, on the edge we share.
+
+00:03:06.486 --> 00:03:10.848
+We use the edge next door as well, but that one has room for us.
+
+00:03:11.528 --> 00:03:15.978
+Can you clear the overflow without moving either pin or adding a single step?
+
+00:03:15.978 --> 00:03:19.443
+Move the bend from the bottom right to the opposite corner.
+
+00:03:19.443 --> 00:03:22.048
+I’ll leave this repair to you.
+
+00:03:22.048 --> 00:03:27.723
+First we give back our slots on the old route, then we book the three edges of the new one.
+
+00:03:27.723 --> 00:03:30.443
+The earlier net hasn’t moved an inch.
+
+00:03:30.443 --> 00:03:36.244
+Check that badge again, one over one, zero overflow, and still just three steps!
+
+00:03:37.284 --> 00:03:40.969
+What if the earlier net had booked an edge along the top instead?
+
+00:03:40.969 --> 00:03:44.669
+Leave our vertical-first route in place for a moment.
+
+00:03:44.669 --> 00:03:48.594
+There’s the conflict again, only this time it’s up at the top.
+
+00:03:48.594 --> 00:03:52.629
+Swing the bend back to the bottom right and the conflict disappears.
+
+00:03:52.629 --> 00:03:57.134
+Neither pin has moved, yet the better route is now the other way round.
+
+00:03:57.134 --> 00:04:02.288
+So whenever you compare two routes, take a good look at where the demand already lies.
+
+00:04:02.968 --> 00:04:07.393
+Let’s make it harder and reserve one edge at the bottom and one at the top.
+
+00:04:07.393 --> 00:04:09.723
+Try each corner in turn.
+
+00:04:09.723 --> 00:04:13.968
+Either way, we hit a full edge and add one unit of overflow.
+
+00:04:13.968 --> 00:04:18.573
+That takes care of both ways of making a single bend between these pins.
+
+00:04:18.573 --> 00:04:21.528
+But have we ruled out every possible path?
+
+00:04:21.528 --> 00:04:24.458
+What if you’re allowed a second bend?
+
+00:04:24.458 --> 00:04:29.628
+Look at that middle edge, two bends give us a route with three steps and no overflow.
+
+00:04:30.668 --> 00:04:35.603
+Let’s go back to that first reservation on the lower edge and prepare our handoff.
+
+00:04:35.603 --> 00:04:38.473
+I’d like you to ask three questions.
+
+00:04:38.473 --> 00:04:40.728
+Which edges have we chosen?
+
+00:04:40.728 --> 00:04:43.228
+How many steps did we take?
+
+00:04:43.228 --> 00:04:46.743
+Have we asked any edge for more slots than it can offer?
+
+00:04:46.743 --> 00:04:51.593
+By going up first we reach B in three steps, with no overflow at all.
+
+00:04:51.593 --> 00:04:55.653
+That’s the corridor plan we hand over to the next stage of routing.
+
+00:04:55.653 --> 00:05:00.653
+Someone still has to choose the exact metal tracks and decide where to change layers.
+
+00:05:00.653 --> 00:05:05.656
+Ready to replay the lesson, practise, or try routing a chip yourself?

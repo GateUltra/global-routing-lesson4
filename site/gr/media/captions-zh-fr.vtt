@@ -1,0 +1,217 @@
+WEBVTT
+
+00:00:00.100 --> 00:00:05.980
+Imaginez que vous traciez une voie ferrée entre deux villes avant la pose des rails.
+
+00:00:05.980 --> 00:00:11.915
+Sur la puce, les deux villes sont les broches A et B.
+
+00:00:11.915 --> 00:00:18.140
+Le routeur global choisit les couloirs entre les régions de la puce.
+
+00:00:18.140 --> 00:00:20.580
+Rapprochons-nous de la grille de planification.
+
+00:00:20.580 --> 00:00:25.810
+A est en bas à gauche, B deux colonnes à droite et une ligne plus haut.
+
+00:00:25.810 --> 00:00:27.800
+Où placeriez-vous le coude ?
+
+00:00:27.800 --> 00:00:33.672
+Imaginez que vous pliez une bande de papier pour poser ses extrémités sur les deux broches.
+
+00:00:34.352 --> 00:00:39.227
+Gardez les broches fixes et accordez un seul virage à votre trajet.
+
+00:00:39.227 --> 00:00:43.932
+Partez de A, choisissez un des deux coins puis rejoignez la broche d’arrivée.
+
+00:00:43.932 --> 00:00:46.567
+Tracez le chemin maintenant.
+
+00:00:46.567 --> 00:00:51.697
+En partant à l’horizontale, on avance de deux pas vers la droite.
+
+00:00:51.697 --> 00:00:54.922
+En tournant vers le haut, on ajoute le dernier pas.
+
+00:00:54.922 --> 00:01:00.412
+En partant à la verticale, on inverse l’ordre et le long segment horizontal passe sur la ligne du haut.
+
+00:01:01.092 --> 00:01:05.577
+Suivez le repère le long du trajet inférieur.
+
+00:01:05.577 --> 00:01:10.357
+Chaque déplacement d’un point de grille au suivant ajoute une arête au compteur.
+
+00:01:10.357 --> 00:01:14.632
+Deux arêtes horizontales plus une verticale donnent trois.
+
+00:01:14.632 --> 00:01:21.777
+En comptant les points, on en trouve quatre car le départ est déjà là avant le premier pas.
+
+00:01:21.777 --> 00:01:28.832
+Le compteur de longueur mesure la distance en unités d’une arête.
+
+00:01:29.512 --> 00:01:32.457
+Suivez maintenant le contour par l’autre côté.
+
+00:01:32.457 --> 00:01:37.502
+Un pas vers le haut et deux vers la droite font toujours trois.
+
+00:01:37.502 --> 00:01:42.372
+Le sens de départ donne son nom au trajet.
+
+00:01:42.372 --> 00:01:48.367
+HV commence à l’horizontale, VH à la verticale.
+
+00:01:48.367 --> 00:01:51.667
+Euler peut superposer les croquis.
+
+00:01:51.667 --> 00:02:00.492
+Leurs extrémités et leurs longueurs coïncident, mais aucune des trois arêtes de l’un n’appartient à l’autre.
+
+00:02:01.532 --> 00:02:05.942
+Un coude plus astucieux permettrait-il d’arriver en deux pas ?
+
+00:02:05.942 --> 00:02:08.482
+Regardez uniquement le déplacement horizontal.
+
+00:02:08.482 --> 00:02:13.977
+Il reste deux colonnes à franchir pour atteindre B et aussi une ligne à monter.
+
+00:02:13.977 --> 00:02:19.997
+Chaque pas autorisé ne réduit qu’un seul de ces écarts.
+
+00:02:19.997 --> 00:02:23.762
+Trois est donc une borne inférieure.
+
+00:02:23.762 --> 00:02:26.247
+Les deux trajets l’atteignent.
+
+00:02:26.247 --> 00:02:30.952
+Pour les départager, le routeur a besoin d’une autre information.
+
+00:02:31.992 --> 00:02:37.292
+Brunel réserve l’arête en bas à droite de la grille.
+
+00:02:37.292 --> 00:02:41.952
+Un réseau déjà tracé occupe sa seule place.
+
+00:02:41.952 --> 00:02:46.722
+Les deux nombres près de l’arête indiquent la demande puis la capacité.
+
+00:02:46.722 --> 00:02:50.967
+Un sur un signifie que l’arête est pleine, sans dépassement.
+
+00:02:50.967 --> 00:02:53.772
+Les autres arêtes sont d’abord libres.
+
+00:02:53.772 --> 00:03:02.156
+Suivez cette réservation pendant l’ajout de notre réseau : le coude seul ne dit pas quelle place est occupée.
+
+00:03:02.836 --> 00:03:06.871
+Tracez en bas le trajet qui part à l’horizontale.
+
+00:03:06.871 --> 00:03:11.801
+Notre réseau demande une deuxième place sur l’arête réservée.
+
+00:03:11.801 --> 00:03:16.411
+L’indicateur passe de un sur un à deux sur un.
+
+00:03:16.411 --> 00:03:21.386
+Retirez la capacité de la demande : le dépassement vaut une unité.
+
+00:03:21.386 --> 00:03:24.676
+Regardez où se place la marque rouge.
+
+00:03:24.676 --> 00:03:27.611
+Elle couvre uniquement l’arête partagée.
+
+00:03:27.611 --> 00:03:34.440
+L’arête voisine appartient aussi au trajet, mais sa demande reste dans la limite.
+
+00:03:35.120 --> 00:03:40.370
+Éliminez le dépassement en conservant les broches et la longueur.
+
+00:03:40.370 --> 00:03:44.265
+Déplacez le coude inférieur droit vers l’autre coin disponible.
+
+00:03:44.265 --> 00:03:47.190
+À vous de jouer !
+
+00:03:47.190 --> 00:03:53.930
+Libérez nos réservations sur les anciennes arêtes, puis réservez les trois nouvelles.
+
+00:03:53.930 --> 00:03:57.765
+Le réseau déjà présent reste exactement en place.
+
+00:03:57.765 --> 00:04:04.780
+Relisez son indicateur : un sur un, aucun dépassement et toujours trois pas.
+
+00:04:05.820 --> 00:04:10.985
+Supposons que le premier réseau ait réservé une arête en haut.
+
+00:04:10.985 --> 00:04:14.445
+Laissez en place un instant notre trajet qui part à la verticale.
+
+00:04:14.445 --> 00:04:19.030
+Le conflit réapparaît, cette fois en haut.
+
+00:04:19.030 --> 00:04:22.670
+Ramenez le coude en bas à droite et il disparaît.
+
+00:04:22.670 --> 00:04:29.430
+L’ordre préféré s’est inversé sans déplacer les broches.
+
+00:04:29.430 --> 00:04:37.040
+Consultez la carte de demande quand vous comparez deux trajets.
+
+00:04:37.720 --> 00:04:42.775
+Réservez à présent une arête en bas et une autre en haut.
+
+00:04:42.775 --> 00:04:45.180
+Essayez les deux coins.
+
+00:04:45.180 --> 00:04:50.020
+Chaque candidat rencontre une arête pleine et ajoute une unité de dépassement.
+
+00:04:50.020 --> 00:04:55.565
+Nous avons épuisé les deux trajets à un seul coude entre ces broches.
+
+00:04:55.565 --> 00:04:59.305
+Avons-nous éliminé tous les chemins possibles ?
+
+00:04:59.305 --> 00:05:02.470
+Et si vous pouviez prendre un deuxième virage ?
+
+00:05:02.470 --> 00:05:09.372
+En passant par l’arête centrale, deux virages suffisent pour arriver en trois pas sans dépassement.
+
+00:05:10.412 --> 00:05:15.672
+Revenez à la réservation initiale du bas et préparez la transmission du tracé.
+
+00:05:15.672 --> 00:05:17.872
+Posez-vous trois questions.
+
+00:05:17.872 --> 00:05:19.862
+Quelles arêtes avons-nous choisies ?
+
+00:05:19.862 --> 00:05:21.802
+Combien de pas représentent-elles ?
+
+00:05:21.802 --> 00:05:25.987
+Une arête demande-t-elle plus de places qu’elle n’en offre ?
+
+00:05:25.987 --> 00:05:30.977
+Notre trajet qui part à la verticale atteint B en trois pas sans dépassement.
+
+00:05:30.977 --> 00:05:36.157
+L’étape suivante reçoit ainsi un plan général des couloirs.
+
+00:05:36.157 --> 00:05:42.217
+Il reste à choisir les pistes métalliques exactes et les changements de couche.
+
+00:05:42.217 --> 00:05:48.904
+Voulez-vous revoir la leçon, faire des exercices ou essayer de router une puce ?

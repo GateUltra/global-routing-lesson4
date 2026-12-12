@@ -1,0 +1,121 @@
+body[data-page=challenge] .intro{padding:16px 0 13px}
+body[data-page=challenge] h1{font-size:clamp(29px,3vw,40px)}
+#challenge{--silver:#bdcdc6;--night:#102f2b;--hair:#d5ddd4;--quiet:#4a6b5d}
+#challenge svg{width:17px;height:17px;flex:none}
+.missions{display:flex;gap:3px;align-items:stretch;border-bottom:1px solid var(--line);margin-bottom:16px}
+.missions button{flex:1;border-bottom:3px solid transparent;justify-content:flex-start;font-weight:630;gap:11px;font-size:15px;padding:11px 8px;color:#567267}
+.missions button:hover{background:#eff2e7}
+.missions button[aria-current=step]{border-color:#1b6b54;color:var(--pine)}
+.missions span{display:inline-flex;justify-content:center;align-items:center;border-radius:50%;border:1px solid #afc1b5;font:12px var(--mono);width:29px;height:29px}
+.missions button[aria-current=step] span{background:var(--pine);color:#f7cb77;border-color:var(--pine)}
+.bench{display:grid;grid-template-columns:minmax(0,1fr) clamp(345px,30vw,411px);gap:19px;align-items:start}
+.instrument,.bc-side{border-radius:18px;box-shadow:0 4px 12px #1e3b2a0e;border:1px solid var(--hair);min-width:0;overflow:hidden}
+.instrument{background:#092625;border-color:#224f42;color:#e9f4d9}
+.bc-bar{background:var(--night);display:flex;align-items:center;justify-content:space-between;gap:8px;padding:10px 17px;border-bottom:1px solid #396056;font:14px var(--mono)}
+.bc-bar strong{font-weight:500;white-space:nowrap;letter-spacing:.03em;color:#ffdd94}
+.bc-bar strong span{color:#b7d3bf}
+.statuslamp{display:inline-block;width:7px;height:7px;background:#84e2aa;box-shadow:0 0 12px #81ffc7;border-radius:100%;margin-right:5px}
+.bc-bar>div{display:flex;gap:6px}
+.bc-bar button{border:1px solid #477063;border-radius:7px;color:#d2e4d7;padding:6px 10px;min-height:31px;font:600 13px DM,'Microsoft YaHei',sans-serif}
+.bc-bar [aria-pressed=true]{color:#d9f6cc;background:#285645;border-color:#5b9578}
+.bc-bar button:hover{background:#397863}
+.bc-tail{border:0;border-top:1px solid #345448}
+#bc-coordinate{color:#ffe2a6}
+.die{display:grid;place-items:center;max-width:100%;background:linear-gradient(90deg,#071f20,#092625 12% 88%,#071f20)}
+#bc-board{display:block;touch-action:none;width:min(100%,max(590px,calc((100svh - 360px)*1.335)));aspect-ratio:844/632;user-select:none;outline-offset:-4px}
+.bc-side{background:var(--white);display:flex;flex-direction:column}
+.bc-side button{font-size:13px;font-weight:650;line-height:1.25;min-height:33px;border:1px solid var(--hair);border-radius:8px;padding:7px 10px;gap:6px}
+.bc-side button:enabled:hover,.bc-side button[aria-pressed=true]{background:#e8f2dc;color:#134132;border-color:#89ae90}
+.bc-objective,.bc-editor,.bc-mentor,#bc-finish{padding:15px 19px}
+#bc-stats{display:flex;justify-content:space-between;align-items:stretch;gap:10px}
+#bc-stats div{flex:1;border-right:1px solid var(--hair)}
+#bc-stats div:last-child{border:0}
+#bc-stats small{display:block;text-transform:uppercase;color:var(--quiet);font:11px var(--mono);letter-spacing:.055em;margin-bottom:5px}
+#bc-stats b{font:21px var(--mono);color:var(--pine)}
+#bc-stats .bad b{color:#b03e22}
+#bc-brief{font-weight:580;line-height:1.44;margin:12px 0;font-size:15px;text-wrap:pretty}
+#bc-nets{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+#bc-nets button{font:13px var(--mono);padding:5px 9px}
+#bc-nets button[aria-pressed=true]{color:white;background:var(--night);border-color:var(--night)}
+#bc-nets b{width:9px;height:9px;display:block;border-radius:3px;background:var(--wire);border:1px solid #0002}
+#bc-nets span{font:12px var(--mono);margin-left:auto;color:#50685c}
+.bc-editor{border-top:1px solid var(--hair)}
+.bc-tabs{display:flex;padding:3px;background:#f0f2eb;gap:4px;border-radius:10px}
+.bc-tabs button{flex:1;color:#587266;border:1px solid transparent}
+.bc-tabs button[aria-pressed=true]{border-color:#d7ded2;background:white;box-shadow:0 2px 3px #14302213}
+.bc-draw,.bc-help,.tcl-actions,.bc-footer,.bc-name,.tcl-label{display:flex;gap:7px;align-items:center;justify-content:space-between}
+.bc-draw{margin-top:10px}
+.bc-draw button,.bc-help button,.bc-footer button{flex:1}
+.bc-mentor{background:linear-gradient(120deg,#eff6e6,#dceede);border-block:1px solid #cddfcf}
+.bc-guide{display:flex;justify-content:space-between;gap:6px;align-items:center;min-height:104px}
+.bc-guide>div{min-width:0}
+.bc-name{justify-content:flex-start;font-size:14px;color:var(--green)}
+#bc-listen{min-height:26px;padding:4px;border-radius:30px;background:#fffc}
+#bc-advice{font-size:14px;line-height:1.5;overflow-wrap:anywhere;margin:5px 0 2px}
+#bc-face{width:27%;max-width:109px;aspect-ratio:1;object-fit:contain;border-radius:50%;border:1px solid #a1c5a1;box-shadow:0 0 0 3px #ffffff50}
+.bc-help{margin-top:11px}
+.bc-help button{background:#ffffffa1;border-color:#bccfbf;font-size:12px;padding:7px 3px}
+#bc-next,#bc-run{background:var(--pine);color:white;border-color:var(--pine)}
+#bc-next:enabled:hover,#bc-run:hover{background:#27715c}
+#bc-results:not(:empty){padding-bottom:13px;font-size:14px;color:#146047;font-weight:630}
+.compare-table div{display:flex;justify-content:space-between;align-items:center;padding:6px 0}
+.compare-table code{font:13px var(--mono)}
+#bc-script{margin-top:10px}
+#bc-code{resize:vertical;display:block;border:0;padding:11px 12px;width:100%;background:#102f2a;color:#ffdf9a;border-radius:8px;font:13px/1.6 var(--mono);tab-size:2}
+.tcl-label,#bc-console{font:12px/1.4 DM,'Microsoft YaHei',sans-serif;color:#3c5e50}
+#bc-starter{border:none;color:var(--green);text-decoration:underline}
+#bc-console{display:block;margin-top:6px}
+#bc-candidates{display:grid;margin-top:4px;gap:3px}
+#bc-candidates button{display:flex;align-items:center;flex-wrap:wrap;justify-content:space-between;gap:3px;padding:4px 8px;text-align:left;min-height:30px;font:11.5px/1.3 var(--mono)}
+#bc-candidates code{font:inherit;overflow-wrap:anywhere}
+#bc-candidates small{font:12px DM,'Microsoft YaHei',sans-serif}
+.tcl-actions{margin-top:8px}
+.bc-info{margin:17px 0;font-size:14px;color:var(--hint);line-height:1.62}
+.bc-info summary{cursor:pointer;font-weight:620;color:var(--green);padding:5px}
+.bc-info>div{display:grid;grid-template-columns:1fr 1fr 1fr;gap:25px;padding:20px 0}
+.bc-info p{margin:8px 0}
+.bc-info h3{color:var(--pine)}
+.bc-info pre{padding:10px;border-radius:8px;color:var(--ink);background:#e6f1e6;font:12px/1.6 var(--mono);white-space:pre-wrap;word-break:break-word}
+@media(min-width:941px) and (max-height:830px){
+ body[data-page=challenge] .intro{padding:11px 0 5px}
+ body[data-page=challenge] h1{font-size:31px}
+ .missions{margin-bottom:12px}.missions button{padding-block:8px}
+ .bc-objective,.bc-editor,.bc-mentor,#bc-finish{padding:11px 15px}
+ #bc-brief{margin:8px 0}.bc-guide{min-height:83px}
+ .bc-bar{padding:7px 14px}
+}
+@media(max-width:940px){
+ .bench{grid-template-columns:100%;gap:12px}
+ .missions button{font-size:13px;gap:6px}
+ .bc-info>div{grid-template-columns:1fr}
+ .bc-side{display:grid;grid-template-columns:1fr 1fr}
+ .bc-editor,.bc-mentor{border:0}
+ .bc-bar{padding:8px 12px}
+ .bc-mentor{border-top:1px solid var(--hair)}
+ #bc-finish{align-self:center}
+}
+@media(max-width:670px){
+ .missions{margin-bottom:10px}
+ .missions button{flex-direction:column;text-align:center;font-size:12px;padding:5px 1px 9px}
+ .missions span{width:23px;height:23px;font-size:11px}
+ .bc-side{display:flex}
+ .bc-editor{border-top:1px solid var(--hair)}
+ .bc-bar{font-size:12px;padding:7px 9px}
+ .bc-bar button{font-size:11px;padding:4px 7px;min-height:29px}
+ .bc-bar strong span{display:none}
+ .bc-bar>div{gap:4px}
+ #bc-coordinate{font-size:11px;letter-spacing:-.065em}
+ .bc-objective,.bc-editor,.bc-mentor,#bc-finish{padding:12px 14px}
+ #bc-finish{width:100%}
+ #bc-brief{margin:9px 0;font-size:14px}
+ .bc-guide{min-height:80px}
+ .bc-objective{order:1}.bc-mentor{order:2}.bc-editor{order:3}#bc-finish{order:4}
+ .bc-info>div{gap:10px}
+}
+@media(max-width:370px){#bc-pan svg{display:none}#bc-fit{padding-inline:4px}}
+@media(min-width:941px) and (min-height:600px){
+ .instrument{position:sticky;top:12px}
+}
+#bc-candidates [data-busy] small{color:#90381c}
+#bc-candidates button[aria-pressed="true"]{box-shadow:inset 3px 0 0 var(--pine)}
+#bc-candidates [data-busy][aria-pressed="true"]{box-shadow:inset 3px 0 0 #b7442b;background:#feefd9}

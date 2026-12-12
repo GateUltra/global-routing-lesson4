@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Silicon Studio · Routing</title>
+  <link rel="icon" href="mark.svg">
+  <link rel="stylesheet" href="studio.css">
+  <link rel="preload" href="fonts/sans.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="fonts/serif.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="classroom.css">
+  <link rel="stylesheet" href="practice.css">
+  <link rel="stylesheet" href="challenge/bench.css">
+  <script type="module" src="studio.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="wrap mast">
+      <a id="home" href="./" class="brand"><img src="mark.svg" alt="">Silicon Studio</a>
+      <div class="mastTools">
+        <button id="exit" class="outline" hidden><i data-icon="back"></i><span data-t="back"></span></button>
+        <div class="locale"><button id="english" lang="en">EN</button><button id="chinese" lang="zh-CN">中文</button></div>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="intro">
+      <div>
+        <p class="eyebrow" id="series"></p>
+        <h1 id="headline"></h1>
+      </div>
+      <label class="autostop" id="pref"><span class="switch"><input type="checkbox" id="interactive" checked><b></b></span><span data-t="pauses"></span></label>
+    </div>
+    <section id="lesson">
+      <div class="desk">
+        <article id="stage">
+          <div class="canvas">
+            <div class="rim">
+              <div id="sceneText"><span class="fig" id="figure"></span><h2 id="sceneTitle"></h2></div>
+              <div id="cueTools" hidden>
+                <button id="undo" data-a="undo"><i data-icon="undo"></i></button>
+                <button id="reset" data-a="reset"><i data-icon="reset"></i></button>
+                <button id="compare" aria-pressed="false"><i data-icon="compare"></i><span data-t="before"></span></button>
+                <button id="hint" aria-pressed="false"><i data-icon="bulb"></i><span data-t="hint"></span></button>
+                <button id="trace" aria-pressed="false"><i data-icon="trace"></i><span data-t="trace"></span></button>
+              </div>
+              <div class="stageBtns">
+                <button id="take" class="outline" disabled><i data-icon="hand"></i><span></span></button>
+                <button id="zoom" class="square" data-a="enlarge"><i data-icon="expand"></i></button>
+              </div>
+            </div>
+            <div id="study">
+              <svg role="group" id="board" viewBox="0 0 800 400"></svg>
+            </div>
+          </div>
+          <div class="mentor">
+            <div class="dialogue">
+              <div class="identity"><span class="wave"><b></b><b></b><b></b><b></b><b></b></span><strong id="name"></strong><span id="role"></span><button id="read" data-a="read" hidden><i data-icon="volume"></i></button></div>
+              <div id="words" aria-live="off"></div>
+            </div>
+            <div id="portrait" aria-hidden="true"></div>
+          </div>
+          <div class="transport">
+            <button id="play" data-a="play" disabled><i data-icon="play"></i></button>
+            <button id="rewind" class="square" data-a="rewind"><i data-icon="rewind"></i></button>
+            <span id="clock" class="clock">0:00</span>
+            <div class="scrubber">
+              <div id="ticks"></div>
+              <input type="range" min="0" max="1" step="0.01" value="0" id="timeline" data-a="timeline">
+              <span id="hoverTime" hidden></span>
+            </div>
+            <span id="total" class="clock"></span>
+            <button id="mute" class="square" data-a="mute"><i data-icon="volume"></i></button>
+            <div class="picker">
+              <button id="speed" class="textControl" data-a="rate" aria-expanded="false" aria-controls="rateMenu">1×</button>
+              <div class="menu rateMenu" id="rateMenu" hidden></div>
+            </div>
+            <div class="picker">
+              <button id="cc" class="square" data-a="cc" aria-expanded="false" aria-controls="captionMenu"><i data-icon="cc"></i></button>
+              <div class="menu" id="captionMenu" hidden></div>
+            </div>
+            <div class="picker">
+              <button id="voice" class="textControl" data-a="voices" aria-expanded="false" aria-controls="voiceMenu"><i data-icon="audio"></i><span></span><i data-icon="down"></i></button>
+              <div class="menu" id="voiceMenu" hidden></div>
+            </div>
+          </div>
+          <section id="curtain" hidden aria-labelledby="completeTitle">
+            <canvas id="vista" aria-hidden="true"></canvas>
+            <button id="dismiss" class="square" data-a="close"><i data-icon="close"></i></button>
+            <div><p class="kicker" data-t="complete"></p><h2 id="completeTitle" data-t="next"></h2>
+              <button class="primary" id="hard"><i data-icon="layers"></i><span data-t="hard"></span><i data-icon="arrow"></i></button>
+              <div class="others"><button id="again"><i data-icon="reset"></i><span data-t="again"></span></button><button id="quiz"><i data-icon="pencil"></i><span data-t="practice"></span></button></div>
+            </div>
+          </section>
+          <div id="mediaError" role="alert" hidden></div>
+        </article>
+        <aside>
+          <div id="sidebar">
+            <div class="tabbar">
+              <button aria-pressed="true" id="chaptersTab"><i data-icon="list"></i><span data-t="chapters"></span></button>
+              <button aria-pressed="false" id="wordsTab"><i data-icon="lines"></i><span data-t="script"></span></button>
+              <button aria-pressed="false" id="notesTab"><i data-icon="book"></i><span data-t="notes"></span></button>
+            </div>
+            <div id="notes" hidden></div>
+            <div id="chapterList"></div>
+            <div id="transcript" hidden></div>
+          </div>
+          <div class="workshop">
+            <div class="workTitle"><i data-icon="flask"></i><h2 id="workLabel"></h2><span id="workCount"></span></div>
+            <div id="experiments"></div>
+            <div id="workbench" hidden>
+              <div id="countdown" hidden><span data-t="success"></span><button id="stay" data-t="stay"></button></div>
+              <p id="task" role="status"></p><div id="inputs"></div>
+              <button class="action" id="resume"></button>
+            </div>
+          </div>
+        </aside>
+      </div>
+      <div class="footlinks">
+        <button id="tryQuiz"><i data-icon="pencil"></i><span data-t="practice"></span><i data-icon="arrow"></i></button>
+        <button id="tryHard"><i data-icon="layers"></i><span data-t="challenge"></span><i data-icon="arrow"></i></button>
+      </div>
+    </section>
+    <section id="practice" hidden></section>
+    <section id="challenge" hidden></section>
+  </main>
+  <noscript>Enable JavaScript to open the interactive lesson.</noscript>
+</body>
+</html>

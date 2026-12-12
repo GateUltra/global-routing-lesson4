@@ -1,0 +1,88 @@
+{
+  "gb": {
+    "seconds": 305.656,
+    "stops": {
+      "draw": 43.348,
+      "repair": 202.048,
+      "bound": 264.458
+    },
+    "peak": 0.7014,
+    "rms": 0.0742
+  },
+  "zh": {
+    "seconds": 348.904,
+    "stops": {
+      "draw": 46.567,
+      "repair": 227.19,
+      "bound": 302.47
+    },
+    "peak": 0.8937,
+    "rms": 0.0724
+  },
+  "us": {
+    "seconds": 307.048,
+    "stops": {
+      "draw": 42.41,
+      "repair": 203.135,
+      "bound": 265.433
+    },
+    "peak": 0.5526,
+    "rms": 0.0742
+  },
+  "in": {
+    "seconds": 325.576,
+    "stops": {
+      "draw": 46.135,
+      "repair": 213.732,
+      "bound": 281.999
+    },
+    "peak": 0.4541,
+    "rms": 0.0742
+  },
+  "mentor": [
+    "gb-detour.mp3",
+    "gb-solved.mp3",
+    "gb-partial.mp3",
+    "gb-start.mp3",
+    "gb-turn.mp3",
+    "gb-finish.mp3",
+    "gb-equal.mp3",
+    "gb-excess.mp3",
+    "gb-clear.mp3",
+    "gb-both.mp3",
+    "gb-slot.mp3",
+    "zh-detour.mp3",
+    "zh-solved.mp3",
+    "zh-partial.mp3",
+    "zh-start.mp3",
+    "zh-turn.mp3",
+    "zh-finish.mp3",
+    "zh-equal.mp3",
+    "zh-excess.mp3",
+    "zh-clear.mp3",
+    "zh-both.mp3",
+    "zh-slot.mp3",
+    "us-detour.mp3",
+    "us-solved.mp3",
+    "us-partial.mp3",
+    "us-start.mp3",
+    "us-turn.mp3",
+    "us-finish.mp3",
+    "us-equal.mp3",
+    "us-excess.mp3",
+    "us-clear.mp3",
+    "us-both.mp3",
+    "us-slot.mp3",
+    "in-detour.mp3",
+    "in-solved.mp3",
+    "in-partial.mp3",
+    "in-start.mp3",
+    "in-turn.mp3",
+    "in-finish.mp3",
+    "in-equal.mp3",
+    "in-excess.mp3",
+    "in-clear.mp3",
+    "in-both.mp3",
+    "in-slot.mp3"
+  ]
+}

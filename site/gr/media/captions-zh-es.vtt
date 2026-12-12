@@ -1,0 +1,217 @@
+WEBVTT
+
+00:00:00.100 --> 00:00:05.980
+Imagina que proyectas un ferrocarril entre dos pueblos antes de colocar un solo raíl.
+
+00:00:05.980 --> 00:00:11.915
+En el chip, esos pueblos son los pines A y B.
+
+00:00:11.915 --> 00:00:18.140
+El enrutador global elige corredores entre regiones del chip.
+
+00:00:18.140 --> 00:00:20.580
+Acércate a la cuadrícula de planificación.
+
+00:00:20.580 --> 00:00:25.810
+A está abajo a la izquierda y B, dos columnas a la derecha y una fila más arriba.
+
+00:00:25.810 --> 00:00:27.800
+¿Dónde pondrías el codo?
+
+00:00:27.800 --> 00:00:33.672
+Imagina que doblas una tira de papel para apoyar sus extremos en los dos pines.
+
+00:00:34.352 --> 00:00:39.227
+Mantén fijos los pines y da un solo giro al recorrido.
+
+00:00:39.227 --> 00:00:43.932
+Sal de A, elige uno de los dos codos y llega al pin de destino.
+
+00:00:43.932 --> 00:00:46.567
+Dibújalo ahora.
+
+00:00:46.567 --> 00:00:51.697
+Si sales de A en horizontal, avanzas dos pasos a la derecha.
+
+00:00:51.697 --> 00:00:54.922
+Al girar hacia arriba añades el último paso.
+
+00:00:54.922 --> 00:01:00.412
+Si sales en vertical, inviertes el orden y el tramo horizontal largo queda en la fila superior.
+
+00:01:01.092 --> 00:01:05.577
+Sigue la marca móvil por el camino inferior.
+
+00:01:05.577 --> 00:01:10.357
+Cada vez que pasa de un punto de la cuadrícula al siguiente se suma una arista.
+
+00:01:10.357 --> 00:01:14.632
+Dos horizontales más una vertical dan tres.
+
+00:01:14.632 --> 00:01:21.777
+Si cuentas los puntos obtienes cuatro, porque el punto de partida ya está ahí antes de moverte.
+
+00:01:21.777 --> 00:01:28.832
+El contador mide la distancia en unidades de una arista.
+
+00:01:29.512 --> 00:01:32.457
+Sigue ahora el contorno por el otro lado.
+
+00:01:32.457 --> 00:01:37.502
+Un paso arriba y dos a la derecha siguen sumando tres.
+
+00:01:37.502 --> 00:01:42.372
+El primer movimiento desde el origen da nombre a la ruta.
+
+00:01:42.372 --> 00:01:48.367
+Llamamos HV a la que empieza en horizontal y VH a la que empieza en vertical.
+
+00:01:48.367 --> 00:01:51.667
+Euler puede superponer los bocetos.
+
+00:01:51.667 --> 00:02:00.492
+Coinciden los extremos y la longitud, aunque ninguna de las tres aristas de un camino pertenece al otro.
+
+00:02:01.532 --> 00:02:05.942
+¿Habría un giro más ingenioso que nos llevara allí en dos pasos?
+
+00:02:05.942 --> 00:02:08.482
+Fíjate solo en el avance horizontal.
+
+00:02:08.482 --> 00:02:13.977
+Faltan dos columnas para llegar a B y además hace falta subir una fila.
+
+00:02:13.977 --> 00:02:19.997
+Cada paso permitido cubre una sola de esas diferencias.
+
+00:02:19.997 --> 00:02:23.762
+Tres es por ello una cota inferior.
+
+00:02:23.762 --> 00:02:26.247
+Los dos codos la alcanzan.
+
+00:02:26.247 --> 00:02:30.952
+Hace falta más información para decidir cuál conservar.
+
+00:02:31.992 --> 00:02:37.292
+Brunel reserva la arista inferior derecha.
+
+00:02:37.292 --> 00:02:41.952
+Una red anterior ya usa su única plaza.
+
+00:02:41.952 --> 00:02:46.722
+Lee los dos números junto a la arista como demanda y capacidad, en ese orden.
+
+00:02:46.722 --> 00:02:50.967
+Uno sobre uno significa que está llena sin superar el límite.
+
+00:02:50.967 --> 00:02:53.772
+Las demás aristas empiezan vacías.
+
+00:02:53.772 --> 00:03:02.156
+Al añadir nuestra red, sigue la reserva en esa arista: el punto de giro por sí solo no indica qué plaza se ha ocupado.
+
+00:03:02.836 --> 00:03:06.871
+Traza por abajo la ruta que empieza en horizontal.
+
+00:03:06.871 --> 00:03:11.801
+Nuestra red pide una segunda plaza en la arista reservada.
+
+00:03:11.801 --> 00:03:16.411
+El indicador pasa de uno sobre uno a dos sobre uno.
+
+00:03:16.411 --> 00:03:21.386
+Resta la capacidad a la demanda: sobra una unidad.
+
+00:03:21.386 --> 00:03:24.676
+Fíjate dónde aparece el rojo.
+
+00:03:24.676 --> 00:03:27.611
+Solo cubre la arista compartida.
+
+00:03:27.611 --> 00:03:34.440
+La arista vecina también forma parte de nuestra ruta, pero su demanda cabe.
+
+00:03:35.120 --> 00:03:40.370
+Mantén fijos los pines y la longitud mientras eliminas el exceso.
+
+00:03:40.370 --> 00:03:44.265
+Mueve el codo inferior derecho a la otra esquina disponible.
+
+00:03:44.265 --> 00:03:47.190
+Te dejo esta reparación.
+
+00:03:47.190 --> 00:03:53.930
+Libera las reservas de nuestra ruta antigua y reserva las tres aristas nuevas.
+
+00:03:53.930 --> 00:03:57.765
+La red anterior sigue exactamente donde estaba.
+
+00:03:57.765 --> 00:04:04.780
+Comprueba su indicador: uno sobre uno, cero exceso y los mismos tres pasos.
+
+00:04:05.820 --> 00:04:10.985
+Supón que la red anterior hubiera reservado una arista de arriba.
+
+00:04:10.985 --> 00:04:14.445
+Deja por un momento nuestra ruta que empieza en vertical.
+
+00:04:14.445 --> 00:04:19.030
+Reaparece el conflicto, esta vez arriba.
+
+00:04:19.030 --> 00:04:22.670
+Devuelve el codo a la esquina inferior derecha y desaparece.
+
+00:04:22.670 --> 00:04:29.430
+Se ha invertido el orden preferido aunque los pines siguen en las mismas coordenadas.
+
+00:04:29.430 --> 00:04:37.040
+Cuando compares dos rutas, consulta el mapa de demanda.
+
+00:04:37.720 --> 00:04:42.775
+Reserva ahora una arista de abajo y otra de arriba.
+
+00:04:42.775 --> 00:04:45.180
+Prueba las dos esquinas.
+
+00:04:45.180 --> 00:04:50.020
+Cada candidata encuentra una arista llena y añade una unidad de exceso.
+
+00:04:50.020 --> 00:04:55.565
+Hemos agotado las dos rutas de un solo giro entre estos pines.
+
+00:04:55.565 --> 00:04:59.305
+¿Hemos descartado todos los caminos posibles?
+
+00:04:59.305 --> 00:05:02.470
+¿Y si pudieras girar dos veces?
+
+00:05:02.470 --> 00:05:09.372
+Por la arista central, dos giros bastan para llegar en tres pasos sin desbordamiento.
+
+00:05:10.412 --> 00:05:15.672
+Vuelve a la reserva inferior inicial y prepara la entrega.
+
+00:05:15.672 --> 00:05:17.872
+Hazte tres preguntas.
+
+00:05:17.872 --> 00:05:19.862
+¿Qué aristas elegimos?
+
+00:05:19.862 --> 00:05:21.802
+¿Cuántos pasos suman?
+
+00:05:21.802 --> 00:05:25.987
+¿Pide alguna arista más plazas de las que tiene?
+
+00:05:25.987 --> 00:05:30.977
+Nuestra ruta que empieza en vertical llega a B en tres pasos y sin exceso.
+
+00:05:30.977 --> 00:05:36.157
+Así la etapa siguiente recibe un plan aproximado de corredores.
+
+00:05:36.157 --> 00:05:42.217
+Aún quedan por elegir las pistas metálicas y los cambios de capa.
+
+00:05:42.217 --> 00:05:48.904
+¿Quieres repetir la clase, practicar o intentar enrutar un chip?

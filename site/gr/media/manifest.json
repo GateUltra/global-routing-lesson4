@@ -1,0 +1,161 @@
+{
+  "tracks": [
+    {
+      "id": "gb",
+      "lang": "en",
+      "label": "British English · Ryan / Thomas",
+      "voice": "en-GB-RyanNeural",
+      "src": "media/narration-gb.mp3",
+      "durations": [
+        31.228,
+        26.332,
+        25.06,
+        28.66,
+        25.756,
+        26.74,
+        27.652,
+        25.756,
+        25.684,
+        27.7,
+        35.088
+      ],
+      "duration": 305.656,
+      "captions": {
+        "en": "media/captions-gb-en.vtt",
+        "zh": "media/captions-gb-zh.vtt",
+        "de": "media/captions-gb-de.vtt",
+        "es": "media/captions-gb-es.vtt",
+        "fr": "media/captions-gb-fr.vtt",
+        "ja": "media/captions-gb-ja.vtt",
+        "ko": "media/captions-gb-ko.vtt"
+      },
+      "sourceVoiceDuration": 296.976,
+      "tempo": 1,
+      "speakerVoices": {
+        "euler": "en-GB-RyanNeural",
+        "brunel": "en-GB-ThomasNeural"
+      }
+    },
+    {
+      "id": "us",
+      "lang": "en",
+      "label": "American English · Andrew / Brian",
+      "voice": "en-US-AndrewNeural",
+      "src": "media/narration-us.mp3",
+      "durations": [
+        30.94,
+        26.116,
+        25.66,
+        29.38,
+        24.412,
+        27.604,
+        28.108,
+        26.092,
+        26.116,
+        27.364,
+        35.256
+      ],
+      "duration": 307.048,
+      "captions": {
+        "en": "media/captions-us-en.vtt",
+        "zh": "media/captions-us-zh.vtt",
+        "de": "media/captions-us-de.vtt",
+        "es": "media/captions-us-es.vtt",
+        "fr": "media/captions-us-fr.vtt",
+        "ja": "media/captions-us-ja.vtt",
+        "ko": "media/captions-us-ko.vtt"
+      },
+      "sourceVoiceDuration": 298.368,
+      "tempo": 1,
+      "speakerVoices": {
+        "euler": "en-US-AndrewNeural",
+        "brunel": "en-US-BrianNeural"
+      }
+    },
+    {
+      "id": "in",
+      "lang": "en",
+      "label": "Indian English · Prabhat",
+      "voice": "en-IN-PrabhatNeural",
+      "src": "media/narration-in.mp3",
+      "durations": [
+        32.38,
+        28.828,
+        27.22,
+        29.5,
+        26.14,
+        28.804,
+        29.62,
+        27.748,
+        27.844,
+        30.892,
+        36.6
+      ],
+      "duration": 325.576,
+      "captions": {
+        "en": "media/captions-in-en.vtt",
+        "zh": "media/captions-in-zh.vtt",
+        "de": "media/captions-in-de.vtt",
+        "es": "media/captions-in-es.vtt",
+        "fr": "media/captions-in-fr.vtt",
+        "ja": "media/captions-in-ja.vtt",
+        "ko": "media/captions-in-ko.vtt"
+      },
+      "sourceVoiceDuration": 316.896,
+      "tempo": 1,
+      "speakerVoices": {
+        "euler": "en-IN-PrabhatNeural",
+        "brunel": "en-IN-PrabhatNeural"
+      }
+    },
+    {
+      "id": "zh",
+      "lang": "zh",
+      "label": "普通话 · 云希 / 云健",
+      "voice": "zh-CN-YunxiNeural",
+      "src": "media/narration-zh.mp3",
+      "durations": [
+        34.252,
+        26.74,
+        28.42,
+        32.02,
+        30.46,
+        30.844,
+        32.284,
+        30.7,
+        31.9,
+        32.692,
+        38.592
+      ],
+      "duration": 348.904,
+      "captions": {
+        "en": "media/captions-zh-en.vtt",
+        "zh": "media/captions-zh-zh.vtt",
+        "de": "media/captions-zh-de.vtt",
+        "es": "media/captions-zh-es.vtt",
+        "fr": "media/captions-zh-fr.vtt",
+        "ja": "media/captions-zh-ja.vtt",
+        "ko": "media/captions-zh-ko.vtt"
+      },
+      "sourceVoiceDuration": 340.224,
+      "tempo": 1,
+      "speakerVoices": {
+        "euler": "zh-CN-YunxiNeural",
+        "brunel": "zh-CN-YunjianNeural"
+      }
+    }
+  ],
+  "cueIds": [
+    "map",
+    "draw",
+    "edges",
+    "mirror",
+    "length",
+    "capacity",
+    "overload",
+    "repair",
+    "reverse",
+    "bound",
+    "handoff"
+  ]
+}

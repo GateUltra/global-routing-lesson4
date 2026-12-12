@@ -1,0 +1,217 @@
+WEBVTT
+
+00:00:00.100 --> 00:00:05.980
+Stell dir vor, du planst eine Bahnstrecke zwischen zwei Städten, bevor das erste Gleis liegt.
+
+00:00:05.980 --> 00:00:11.915
+Auf unserem Chip sind die Städte die Anschlüsse A und B.
+
+00:00:11.915 --> 00:00:18.140
+Beim Global Routing werden Korridore zwischen den Chipregionen ausgewählt.
+
+00:00:18.140 --> 00:00:20.580
+Schauen wir uns das Planungsraster genauer an.
+
+00:00:20.580 --> 00:00:25.810
+A liegt unten links, B zwei Spalten weiter rechts und eine Zeile höher.
+
+00:00:25.810 --> 00:00:27.800
+Wo würdest du abbiegen?
+
+00:00:27.800 --> 00:00:33.672
+Stell dir einen Papierstreifen vor, den du so knickst, dass seine Enden auf beiden Anschlüssen liegen.
+
+00:00:34.352 --> 00:00:39.227
+Lass die Anschlüsse an ihrem Platz und plane genau einen Knick ein.
+
+00:00:39.227 --> 00:00:43.932
+Beginne bei A, wähle eine der beiden Ecken und verbinde sie mit dem Zielanschluss.
+
+00:00:43.932 --> 00:00:46.567
+Zeichne die Route einmal selbst.
+
+00:00:46.567 --> 00:00:51.697
+Startest du bei A waagerecht, geht es zuerst zwei Schritte nach rechts.
+
+00:00:51.697 --> 00:00:54.922
+Nach dem Abbiegen fehlt nur ein Schritt nach oben.
+
+00:00:54.922 --> 00:01:00.412
+Startest du senkrecht, kehrt sich die Reihenfolge um und die lange waagerechte Strecke liegt oben.
+
+00:01:01.092 --> 00:01:05.577
+Beobachte den Punkt auf der unteren Route.
+
+00:01:05.577 --> 00:01:10.357
+Mit jedem Schritt zum nächsten Rasterpunkt kommt eine Kante zur Zählung hinzu.
+
+00:01:10.357 --> 00:01:14.632
+Zwei waagerechte und eine senkrechte Kante ergeben drei.
+
+00:01:14.632 --> 00:01:21.777
+Zählst du die Punkte, kommst du auf vier, weil der Startpunkt schon vor dem ersten Schritt mitzählt.
+
+00:01:21.777 --> 00:01:28.832
+Der Längenzähler misst den zurückgelegten Weg in Rasterkanten.
+
+00:01:29.512 --> 00:01:32.457
+Fahre jetzt die andere Seite des Rechtecks entlang.
+
+00:01:32.457 --> 00:01:37.502
+Ein Schritt nach oben und zwei nach rechts ergeben ebenfalls drei.
+
+00:01:37.502 --> 00:01:42.372
+Die Richtung beim Verlassen der Quelle bestimmt den Namen der Route.
+
+00:01:42.372 --> 00:01:48.367
+HV beginnt horizontal, VH vertikal.
+
+00:01:48.367 --> 00:01:51.667
+Euler kann die beiden Skizzen übereinanderlegen.
+
+00:01:51.667 --> 00:02:00.492
+Endpunkte und Länge stimmen überein, doch die Routen haben keine ihrer drei Kanten gemeinsam.
+
+00:02:01.532 --> 00:02:05.942
+Gibt es einen geschickteren Knick, der nur zwei Schritte braucht?
+
+00:02:05.942 --> 00:02:08.482
+Betrachte zunächst nur die waagerechte Richtung.
+
+00:02:08.482 --> 00:02:13.977
+Bis B fehlen zwei Spalten und zusätzlich eine Zeile in senkrechter Richtung.
+
+00:02:13.977 --> 00:02:19.997
+Jeder erlaubte Schritt verringert nur einen dieser Abstände.
+
+00:02:19.997 --> 00:02:23.762
+Drei Schritte sind also die Untergrenze.
+
+00:02:23.762 --> 00:02:26.247
+Beide Routen mit einem Knick erreichen sie.
+
+00:02:26.247 --> 00:02:30.952
+Für die Auswahl braucht der Router weitere Informationen.
+
+00:02:31.992 --> 00:02:37.292
+Brunel reserviert die untere rechte Kante im Raster.
+
+00:02:37.292 --> 00:02:41.952
+Ein bereits verlegtes Netz belegt dort den einzigen Platz.
+
+00:02:41.952 --> 00:02:46.722
+Die beiden Zahlen neben der Kante zeigen zuerst den Bedarf und dann die Kapazität.
+
+00:02:46.722 --> 00:02:50.967
+1/1 bedeutet, dass die Kante voll ist und ihre Kapazität genau ausreicht.
+
+00:02:50.967 --> 00:02:53.772
+Die anderen Kanten sind zunächst frei.
+
+00:02:53.772 --> 00:03:02.156
+Beobachte diese Reservierung, wenn unser Netz hinzukommt. Am Eckpunkt allein erkennst du den belegten Platz nicht.
+
+00:03:02.836 --> 00:03:06.871
+Lege die horizontal beginnende Route auf die untere Zeile.
+
+00:03:06.871 --> 00:03:11.801
+Unser Netz benötigt einen zweiten Platz auf der reservierten Kante.
+
+00:03:11.801 --> 00:03:16.411
+Die Anzeige springt von 1/1 auf 2/1.
+
+00:03:16.411 --> 00:03:21.386
+Ziehe die Kapazität vom Bedarf ab. Die Überbelegung beträgt eins.
+
+00:03:21.386 --> 00:03:24.676
+Wo taucht die rote Markierung auf?
+
+00:03:24.676 --> 00:03:27.611
+Sie liegt nur auf der gemeinsam genutzten Kante.
+
+00:03:27.611 --> 00:03:34.440
+Auch die Nachbarkante gehört zur Route, doch dort reicht die Kapazität aus.
+
+00:03:35.120 --> 00:03:40.370
+Beseitige die Überbelegung bei unveränderten Anschlüssen und gleicher Länge.
+
+00:03:40.370 --> 00:03:44.265
+Verlege den Knick von unten rechts an die andere mögliche Ecke.
+
+00:03:44.265 --> 00:03:47.190
+Ich überlasse dir diese Reparatur.
+
+00:03:47.190 --> 00:03:53.930
+Gib unsere alten Kanten frei und reserviere die drei neuen.
+
+00:03:53.930 --> 00:03:57.765
+Das bereits verlegte Netz bleibt an seinem Platz.
+
+00:03:57.765 --> 00:04:04.780
+Lies die Anzeige noch einmal ab. Sie steht bei 1/1, die Überbelegung ist null und der Weg weiterhin drei Schritte lang.
+
+00:04:05.820 --> 00:04:10.985
+Was wäre, wenn das frühere Netz stattdessen eine obere Kante reserviert hätte?
+
+00:04:10.985 --> 00:04:14.445
+Lass unsere vertikal beginnende Route zunächst liegen.
+
+00:04:14.445 --> 00:04:19.030
+Der Konflikt taucht wieder auf, diesmal oben.
+
+00:04:19.030 --> 00:04:22.670
+Verschiebe den Knick nach unten rechts, dann verschwindet er.
+
+00:04:22.670 --> 00:04:29.430
+Jetzt ist die andere Reihenfolge günstiger, obwohl sich die Anschlusskoordinaten nicht geändert haben.
+
+00:04:29.430 --> 00:04:37.040
+Vergleiche bei zwei Routen immer auch die Belegung der Kanten.
+
+00:04:37.720 --> 00:04:42.775
+Reserviere nun gleichzeitig eine untere und eine obere Kante.
+
+00:04:42.775 --> 00:04:45.180
+Teste beide Ecken.
+
+00:04:45.180 --> 00:04:50.020
+Jede Route trifft auf eine volle Kante und verursacht eine Überbelegung von eins.
+
+00:04:50.020 --> 00:04:55.565
+Für diese Anschlüsse sind damit beide Muster mit genau einem Knick geprüft.
+
+00:04:55.565 --> 00:04:59.305
+Haben wir damit wirklich alle Wege ausgeschlossen?
+
+00:04:59.305 --> 00:05:02.470
+Was passiert, wenn du zweimal abbiegen darfst?
+
+00:05:02.470 --> 00:05:09.372
+Über die mittlere Kante genügen zwei Knicke und drei Schritte ohne Überlauf.
+
+00:05:10.412 --> 00:05:15.672
+Kehre zur ursprünglichen Reservierung unten zurück und bereite die Übergabe vor.
+
+00:05:15.672 --> 00:05:17.872
+Stell dir drei Fragen.
+
+00:05:17.872 --> 00:05:19.862
+Welche Kanten haben wir ausgewählt?
+
+00:05:19.862 --> 00:05:21.802
+Wie viele Schritte ergeben sie?
+
+00:05:21.802 --> 00:05:25.987
+Übersteigt irgendwo der Bedarf die Kapazität?
+
+00:05:25.987 --> 00:05:30.977
+Unsere vertikal beginnende Route erreicht B in drei Schritten ohne Überbelegung.
+
+00:05:30.977 --> 00:05:36.157
+Die nächste Routingstufe erhält damit einen groben Korridorplan.
+
+00:05:36.157 --> 00:05:42.217
+Die genauen Metallspuren und die Stellen für den Lagenwechsel sind noch zu wählen.
+
+00:05:42.217 --> 00:05:48.904
+Möchtest du die Lektion wiederholen, üben oder selbst einen Chip verdrahten?
